@@ -1,0 +1,24 @@
+{
+  "name": "atomicticket",
+  "version": "1.0.0",
+  "description": "\"Backend ticket reservation system focused on concurrency control, race-condition prevention, and data consistency under high load\"",
+  "homepage": "https://github.com/3li7assan808/AtomicTicket#readme",
+  "bugs": {
+    "url": "https://github.com/3li7assan808/AtomicTicket/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3li7assan808/AtomicTicket.git"
+  },
+  "license": "ISC",
+  "author": "3li7assan808",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
